@@ -16,6 +16,7 @@ analysis/
   sample_flow.py             sample funnel (Figure 1) and the 88 incidents excluded on manual review
   analysis.py                every statistic in the paper -> out/results.json, out/codes_both_models.csv
   figures.py                 Figures 1-6 -> out/*.png
+  export_review_csv.py       both models' answers side by side as CSV for human review -> out/review_*.csv
   r14_code_480.py            evidence coding of the 480 incidents (rules v3)
   r19_detection.py           detection-source coding (RQ3)
   r20_rq3.py                 RQ3 analysis plan, fixed before the associations were computed
@@ -28,6 +29,12 @@ analysis/
   dev50/                     codes of the two authors on the first 50 development incidents (earlier codebook)
   out/                       results, figures and model codes produced by the scripts
 ```
+
+For reviewing the coding by hand, open the CSV files in `analysis/out/`:
+
+- `review_evidence_codes.csv`: one row per incident and mechanism (480 x 9 = 4,320 rows). For each model: the code, the supporting passage, the reason, and whether the passage was found in the text. `both_models_evidence` is the measure used in the paper; `models_agree` shows where the two models differ.
+- `review_detection.csv`: one row per incident, with each model's detection source (internal, external or unclear), the type of outside detector, passage and reason. `primary_label` is the label used for RQ3.
+- `codes_both_models.csv`: the final evidence measure only, one row per incident.
 
 Each model answer (`*.jsonl`, one incident per line) holds the model version reported by the API, token usage, and for each mechanism the code, the supporting passage, a short reason and whether the passage was found in the text.
 
@@ -51,6 +58,7 @@ pip install -r requirements.txt
    python analysis.py
    python figures.py
    python r20_rq3.py         # RQ3 tables as specified in the analysis plan
+   python export_review_csv.py
    ```
 
 Steps 2 and 3 reproduce `out/` exactly.
