@@ -1,0 +1,1109 @@
+{
+ "unverified": {
+  "gpt": 4,
+  "claude": 7,
+  "total": 8640
+ },
+ "models": {
+  "gpt": [
+   "gpt-6.2-sol"
+  ],
+  "claude": [
+   "claude-sonnet-5-6"
+  ]
+ },
+ "indicator": {
+  "monitoring": {
+   "both": {
+    "k": 16,
+    "n": 480,
+    "pct": 3.3,
+    "lo": 2.1,
+    "hi": 5.3
+   },
+   "either": {
+    "k": 32,
+    "n": 480,
+    "pct": 6.7,
+    "lo": 4.8,
+    "hi": 9.3
+   },
+   "gpt": 18,
+   "claude": 30,
+   "absence_both": 3,
+   "in_scope": 480,
+   "kappa": 0.65
+  },
+  "authority_report": {
+   "both": {
+    "k": 15,
+    "n": 480,
+    "pct": 3.1,
+    "lo": 1.9,
+    "hi": 5.1
+   },
+   "either": {
+    "k": 25,
+    "n": 480,
+    "pct": 5.2,
+    "lo": 3.6,
+    "hi": 7.6
+   },
+   "gpt": 20,
+   "claude": 20,
+   "absence_both": 2,
+   "in_scope": 378,
+   "kappa": 0.74
+  },
+  "response": {
+   "both": {
+    "k": 189,
+    "n": 480,
+    "pct": 39.4,
+    "lo": 35.1,
+    "hi": 43.8
+   },
+   "either": {
+    "k": 233,
+    "n": 480,
+    "pct": 48.5,
+    "lo": 44.1,
+    "hi": 53.0
+   },
+   "gpt": 214,
+   "claude": 208,
+   "absence_both": 3,
+   "in_scope": 480,
+   "kappa": 0.81
+  },
+  "withdrawal": {
+   "both": {
+    "k": 56,
+    "n": 480,
+    "pct": 11.7,
+    "lo": 9.1,
+    "hi": 14.8
+   },
+   "either": {
+    "k": 79,
+    "n": 480,
+    "pct": 16.5,
+    "lo": 13.4,
+    "hi": 20.0
+   },
+   "gpt": 72,
+   "claude": 63,
+   "absence_both": 4,
+   "in_scope": 480,
+   "kappa": 0.8
+  },
+  "communication": {
+   "both": {
+    "k": 176,
+    "n": 480,
+    "pct": 36.7,
+    "lo": 32.5,
+    "hi": 41.1
+   },
+   "either": {
+    "k": 239,
+    "n": 480,
+    "pct": 49.8,
+    "lo": 45.3,
+    "hi": 54.2
+   },
+   "gpt": 218,
+   "claude": 197,
+   "absence_both": 3,
+   "in_scope": 480,
+   "kappa": 0.73
+  },
+  "accountability": {
+   "both": {
+    "k": 34,
+    "n": 480,
+    "pct": 7.1,
+    "lo": 5.1,
+    "hi": 9.7
+   },
+   "either": {
+    "k": 64,
+    "n": 480,
+    "pct": 13.3,
+    "lo": 10.6,
+    "hi": 16.7
+   },
+   "gpt": 53,
+   "claude": 45,
+   "absence_both": 15,
+   "in_scope": 480,
+   "kappa": 0.66
+  },
+  "art22": {
+   "both": {
+    "k": 6,
+    "n": 480,
+    "pct": 1.2,
+    "lo": 0.6,
+    "hi": 2.7
+   },
+   "either": {
+    "k": 13,
+    "n": 480,
+    "pct": 2.7,
+    "lo": 1.6,
+    "hi": 4.6
+   },
+   "gpt": 9,
+   "claude": 10,
+   "absence_both": 0,
+   "in_scope": 33,
+   "kappa": 0.62
+  },
+  "art33": {
+   "both": {
+    "k": 5,
+    "n": 480,
+    "pct": 1.0,
+    "lo": 0.4,
+    "hi": 2.4
+   },
+   "either": {
+    "k": 8,
+    "n": 480,
+    "pct": 1.7,
+    "lo": 0.8,
+    "hi": 3.3
+   },
+   "gpt": 7,
+   "claude": 6,
+   "absence_both": 0,
+   "in_scope": 37,
+   "kappa": 0.77
+  },
+  "art35": {
+   "both": {
+    "k": 0,
+    "n": 480,
+    "pct": 0.0,
+    "lo": 0.0,
+    "hi": 0.8
+   },
+   "either": {
+    "k": 0,
+    "n": 480,
+    "pct": 0.0,
+    "lo": 0.0,
+    "hi": 0.8
+   },
+   "gpt": 0,
+   "claude": 0,
+   "absence_both": 0,
+   "in_scope": 277,
+   "kappa": null
+  }
+ },
+ "kappa_models_pooled": 0.81,
+ "any": {
+  "both": {
+   "k": 263,
+   "n": 480,
+   "pct": 54.8,
+   "lo": 50.3,
+   "hi": 59.2
+  },
+  "either": {
+   "k": 321,
+   "n": 480,
+   "pct": 66.9,
+   "lo": 62.5,
+   "hi": 70.9
+  },
+  "none_either": {
+   "k": 159,
+   "n": 480,
+   "pct": 33.1,
+   "lo": 29.1,
+   "hi": 37.5
+  },
+  "kappa": 0.77,
+  "n_mech": {
+   "0": 217,
+   "1": 108,
+   "2": 95,
+   "3": 46,
+   "4": 9,
+   "5": 5
+  }
+ },
+ "pattern": {
+  "act_or_speak": {
+   "k": 243,
+   "n": 480,
+   "pct": 50.6,
+   "lo": 46.2,
+   "hi": 55.1
+  },
+  "monitor_or_account": {
+   "k": 50,
+   "n": 480,
+   "pct": 10.4,
+   "lo": 8.0,
+   "hi": 13.5
+  },
+  "act_without_gov": 198,
+  "act_n": 243
+ },
+ "framework": {
+  "AI Act": {
+   "k": 31,
+   "n": 480,
+   "pct": 6.5,
+   "lo": 4.6,
+   "hi": 9.0
+  },
+  "NIST AI RMF": {
+   "k": 255,
+   "n": 480,
+   "pct": 53.1,
+   "lo": 48.7,
+   "hi": 57.5
+  },
+  "GDPR": {
+   "k": 11,
+   "n": 480,
+   "pct": 2.3,
+   "lo": 1.3,
+   "hi": 4.1
+  }
+ },
+ "quartile_words": [
+  870,
+  1607,
+  3242
+ ],
+ "any_by_quartile": [
+  {
+   "k": 52,
+   "n": 120,
+   "pct": 43.3,
+   "lo": 34.8,
+   "hi": 52.3
+  },
+  {
+   "k": 59,
+   "n": 120,
+   "pct": 49.2,
+   "lo": 40.4,
+   "hi": 58.0
+  },
+  {
+   "k": 68,
+   "n": 120,
+   "pct": 56.7,
+   "lo": 47.7,
+   "hi": 65.2
+  },
+  {
+   "k": 84,
+   "n": 120,
+   "pct": 70.0,
+   "lo": 61.3,
+   "hi": 77.5
+  }
+ ],
+ "any_by_risk": {
+  "Safety/Failures": {
+   "k": 98,
+   "n": 173,
+   "pct": 56.6,
+   "lo": 49.2,
+   "hi": 63.8
+  },
+  "Discrimination/Bias": {
+   "k": 78,
+   "n": 142,
+   "pct": 54.9,
+   "lo": 46.7,
+   "hi": 62.9
+  },
+  "Privacy/Security": {
+   "k": 36,
+   "n": 65,
+   "pct": 55.4,
+   "lo": 43.3,
+   "hi": 66.8
+  },
+  "HCI Issues": {
+   "k": 14,
+   "n": 30,
+   "pct": 46.7,
+   "lo": 30.2,
+   "hi": 63.9
+  },
+  "Unclassified": {
+   "k": 34,
+   "n": 62,
+   "pct": 54.8,
+   "lo": 42.5,
+   "hi": 66.6
+  },
+  "Socioeconomic/Environmental": {
+   "k": 3,
+   "n": 8,
+   "pct": 37.5,
+   "lo": 13.7,
+   "hi": 69.4
+  }
+ },
+ "risk_chi2_p": 0.847,
+ "any_model": {
+  "log_words_sd": [
+   1.6038,
+   1.3208,
+   1.9657,
+   0.0
+  ],
+  "discrimination": [
+   0.8896,
+   0.5622,
+   1.4068,
+   0.6168
+  ],
+  "privacy": [
+   0.7291,
+   0.4001,
+   1.3292,
+   0.3013
+  ],
+  "other": [
+   0.6242,
+   0.3568,
+   1.0862,
+   0.0955
+  ],
+  "year_sd": [
+   1.2094,
+   0.9847,
+   1.489,
+   0.0699
+  ]
+ },
+ "rules_sensitivity": {
+  "n": 138,
+  "monitoring": [
+   18.3,
+   2.3
+  ],
+  "authority_report": [
+   6.0,
+   4.0
+  ],
+  "response": [
+   52.0,
+   47.1
+  ],
+  "withdrawal": [
+   14.5,
+   11.5
+  ],
+  "communication": [
+   54.2,
+   42.1
+  ],
+  "accountability": [
+   15.8,
+   10.3
+  ],
+  "art22": [
+   3.2,
+   2.3
+  ],
+  "art33": [
+   2.0,
+   2.0
+  ],
+  "art35": [
+   0.0,
+   0.0
+  ],
+  "any": [
+   72.8,
+   61.5
+  ]
+ },
+ "dev50": {
+  "n": 50,
+  "kappa": 0.77,
+  "ci": [
+   0.7,
+   0.82
+  ],
+  "binary": 0.74
+ },
+ "validation": {
+  "n": 40,
+  "by": {
+   "monitoring": {
+    "p1": 3,
+    "p2": 1,
+    "ai": 2,
+    "kappa": 0.48,
+    "ac1": 0.94,
+    "tp": 1,
+    "fp": 0,
+    "fn": 0,
+    "w_p1": 5.1,
+    "w_p2": 1.7,
+    "w_ai": 3.4,
+    "w_ai_either": 6.8
+   },
+   "authority_report": {
+    "p1": 2,
+    "p2": 1,
+    "ai": 1,
+    "kappa": 0.66,
+    "ac1": 0.97,
+    "tp": 1,
+    "fp": 0,
+    "fn": 0,
+    "w_p1": 3.4,
+    "w_p2": 1.7,
+    "w_ai": 1.7,
+    "w_ai_either": 5.1
+   },
+   "response": {
+    "p1": 23,
+    "p2": 16,
+    "ai": 17,
+    "kappa": 0.66,
+    "ac1": 0.65,
+    "tp": 15,
+    "fp": 0,
+    "fn": 1,
+    "w_p1": 53.5,
+    "w_p2": 33.6,
+    "w_ai": 36.9,
+    "w_ai_either": 53.5
+   },
+   "withdrawal": {
+    "p1": 9,
+    "p2": 5,
+    "ai": 6,
+    "kappa": 0.66,
+    "ac1": 0.86,
+    "tp": 5,
+    "fp": 0,
+    "fn": 0,
+    "w_p1": 15.3,
+    "w_p2": 8.5,
+    "w_ai": 10.2,
+    "w_ai_either": 15.3
+   },
+   "communication": {
+    "p1": 21,
+    "p2": 17,
+    "ai": 18,
+    "kappa": 0.8,
+    "ac1": 0.8,
+    "tp": 16,
+    "fp": 0,
+    "fn": 1,
+    "w_p1": 45.3,
+    "w_p2": 32.1,
+    "w_ai": 37.0,
+    "w_ai_either": 48.6
+   },
+   "accountability": {
+    "p1": 5,
+    "p2": 3,
+    "ai": 3,
+    "kappa": 0.72,
+    "ac1": 0.94,
+    "tp": 2,
+    "fp": 0,
+    "fn": 1,
+    "w_p1": 8.5,
+    "w_p2": 5.1,
+    "w_ai": 5.1,
+    "w_ai_either": 15.3
+   },
+   "art22": {
+    "p1": 1,
+    "p2": 3,
+    "ai": 1,
+    "kappa": 0.48,
+    "ac1": 0.94,
+    "tp": 1,
+    "fp": 0,
+    "fn": 0,
+    "w_p1": 3.3,
+    "w_p2": 9.9,
+    "w_ai": 3.3,
+    "w_ai_either": 6.6
+   },
+   "art33": {
+    "p1": 0,
+    "p2": 0,
+    "ai": 0,
+    "kappa": null,
+    "ac1": 1.0,
+    "tp": 0,
+    "fp": 0,
+    "fn": 0,
+    "w_p1": 0.0,
+    "w_p2": 0.0,
+    "w_ai": 0.0,
+    "w_ai_either": 0.0
+   },
+   "art35": {
+    "p1": 0,
+    "p2": 0,
+    "ai": 0,
+    "kappa": null,
+    "ac1": 1.0,
+    "tp": 0,
+    "fp": 0,
+    "fn": 0,
+    "w_p1": 0.0,
+    "w_p2": 0.0,
+    "w_ai": 0.0,
+    "w_ai_either": 0.0
+   },
+   "any": {
+    "p1": 31,
+    "p2": 26,
+    "ai": 25,
+    "kappa": 0.7,
+    "ac1": 0.79,
+    "tp": 22,
+    "fp": 0,
+    "fn": 4,
+    "w_p1": 71.9,
+    "w_p2": 57.0,
+    "w_ai": 53.7,
+    "w_ai_either": 76.9
+   }
+  },
+  "kappa_people": 0.77,
+  "kappa_people_ci": [
+   0.64,
+   0.86
+  ],
+  "both": {
+   "tp": 41,
+   "fp": 0,
+   "fn": 3,
+   "precision": 1.0,
+   "recall": 0.93,
+   "k1": 0.83,
+   "k1_ci": [
+    0.74,
+    0.91
+   ],
+   "k2": 0.85,
+   "k2_ci": [
+    0.76,
+    0.92
+   ]
+  },
+  "either": {
+   "tp": 44,
+   "fp": 9,
+   "fn": 0,
+   "precision": 0.83,
+   "recall": 1.0,
+   "k1": 0.91,
+   "k2": 0.7
+  },
+  "gpt": {
+   "tp": 43,
+   "fp": 4,
+   "fn": 1,
+   "precision": 0.91,
+   "recall": 0.98,
+   "k1": 0.91,
+   "k2": 0.75
+  },
+  "claude": {
+   "tp": 42,
+   "fp": 5,
+   "fn": 2,
+   "precision": 0.89,
+   "recall": 0.95,
+   "k1": 0.83,
+   "k2": 0.79
+  },
+  "strata": {
+   "rare_mechanism": 20,
+   "other": 20
+  }
+ },
+ "detection": {
+  "gpt": {
+   "external": 389,
+   "unclear": 56,
+   "internal": 35
+  },
+  "claude": {
+   "external": 386,
+   "unclear": 47,
+   "internal": 47
+  },
+  "same": 0.91,
+  "kappa": 0.76,
+  "primary": {
+   "external": 371,
+   "excluded": 77,
+   "internal": 32
+  },
+  "secondary": {
+   "external": 371,
+   "excluded": 59,
+   "internal": 50
+  },
+  "types": {
+   "user_or_affected": 208,
+   "researcher_or_ngo": 60,
+   "journalist_media": 45,
+   "regulator_or_government": 21,
+   "court_or_legal": 10,
+   "other_company": 3
+  },
+  "overlap": {
+   "monitoring": 1,
+   "response": 0,
+   "withdrawal": 0,
+   "communication": 4,
+   "accountability": 0
+  },
+  "main": [
+   {
+    "k": "monitoring",
+    "internal": {
+     "k": 3,
+     "n": 32,
+     "pct": 9.4,
+     "lo": 3.2,
+     "hi": 24.2
+    },
+    "external": {
+     "k": 9,
+     "n": 371,
+     "pct": 2.4,
+     "lo": 1.3,
+     "hi": 4.5
+    },
+    "fisher": 0.061192328239101514,
+    "OR": [
+     4.11,
+     0.95,
+     14.53
+    ],
+    "p": 0.057081706440152515,
+    "holm": 0.11416341288030503
+   },
+   {
+    "k": "response",
+    "internal": {
+     "k": 21,
+     "n": 32,
+     "pct": 65.6,
+     "lo": 48.3,
+     "hi": 79.6
+    },
+    "external": {
+     "k": 137,
+     "n": 371,
+     "pct": 36.9,
+     "lo": 32.2,
+     "hi": 41.9
+    },
+    "fisher": 0.0021471456492932286,
+    "OR": [
+     2.94,
+     1.39,
+     6.53
+    ],
+    "p": 0.004583802074771045,
+    "holm": 0.01833520829908418
+   },
+   {
+    "k": "withdrawal",
+    "internal": {
+     "k": 3,
+     "n": 32,
+     "pct": 9.4,
+     "lo": 3.2,
+     "hi": 24.2
+    },
+    "external": {
+     "k": 43,
+     "n": 371,
+     "pct": 11.6,
+     "lo": 8.7,
+     "hi": 15.2
+    },
+    "fisher": 1.0,
+    "OR": [
+     0.95,
+     0.24,
+     2.74
+    ],
+    "p": 0.9269754707516987,
+    "holm": 0.9269754707516987
+   },
+   {
+    "k": "communication",
+    "internal": {
+     "k": 18,
+     "n": 32,
+     "pct": 56.2,
+     "lo": 39.3,
+     "hi": 71.8
+    },
+    "external": {
+     "k": 118,
+     "n": 371,
+     "pct": 31.8,
+     "lo": 27.3,
+     "hi": 36.7
+    },
+    "fisher": 0.010097625394263784,
+    "OR": [
+     2.62,
+     1.26,
+     5.55
+    ],
+    "p": 0.009846920818091031,
+    "holm": 0.029540762454273093
+   },
+   {
+    "k": "accountability",
+    "internal": {
+     "k": 8,
+     "n": 32,
+     "pct": 25.0,
+     "lo": 13.3,
+     "hi": 42.1
+    },
+    "external": {
+     "k": 22,
+     "n": 371,
+     "pct": 5.9,
+     "lo": 3.9,
+     "hi": 8.8
+    },
+    "fisher": 0.0011056770105889663,
+    "OR": [
+     5.29,
+     2.03,
+     13.1
+    ],
+    "p": 0.001078890655250116,
+    "holm": 0.00539445327625058
+   }
+  ],
+  "sensitivity": [
+   {
+    "k": "monitoring",
+    "internal": {
+     "k": 2,
+     "n": 31,
+     "pct": 6.5,
+     "lo": 1.8,
+     "hi": 20.7
+    },
+    "external": {
+     "k": 9,
+     "n": 371,
+     "pct": 2.4,
+     "lo": 1.3,
+     "hi": 4.5
+    },
+    "fisher": 0.20494071895972904,
+    "OR": [
+     3.01,
+     0.54,
+     11.82
+    ],
+    "p": 0.1825550263170097,
+    "holm": 0.3651100526340194
+   },
+   {
+    "k": "response",
+    "internal": {
+     "k": 21,
+     "n": 32,
+     "pct": 65.6,
+     "lo": 48.3,
+     "hi": 79.6
+    },
+    "external": {
+     "k": 129,
+     "n": 362,
+     "pct": 35.6,
+     "lo": 30.9,
+     "hi": 40.7
+    },
+    "fisher": 0.0011209520680269254,
+    "OR": [
+     3.17,
+     1.49,
+     7.04
+    ],
+    "p": 0.0025534759934754407,
+    "holm": 0.010213903973901763
+   },
+   {
+    "k": "withdrawal",
+    "internal": {
+     "k": 3,
+     "n": 32,
+     "pct": 9.4,
+     "lo": 3.2,
+     "hi": 24.2
+    },
+    "external": {
+     "k": 41,
+     "n": 368,
+     "pct": 11.1,
+     "lo": 8.3,
+     "hi": 14.8
+    },
+    "fisher": 1.0,
+    "OR": [
+     0.98,
+     0.25,
+     2.83
+    ],
+    "p": 0.968540871225562,
+    "holm": 0.968540871225562
+   },
+   {
+    "k": "communication",
+    "internal": {
+     "k": 15,
+     "n": 28,
+     "pct": 53.6,
+     "lo": 35.8,
+     "hi": 70.5
+    },
+    "external": {
+     "k": 114,
+     "n": 367,
+     "pct": 31.1,
+     "lo": 26.5,
+     "hi": 36.0
+    },
+    "fisher": 0.02039279717601962,
+    "OR": [
+     2.51,
+     1.15,
+     5.51
+    ],
+    "p": 0.020605533421962054,
+    "holm": 0.06181660026588616
+   },
+   {
+    "k": "accountability",
+    "internal": {
+     "k": 8,
+     "n": 32,
+     "pct": 25.0,
+     "lo": 13.3,
+     "hi": 42.1
+    },
+    "external": {
+     "k": 22,
+     "n": 370,
+     "pct": 5.9,
+     "lo": 4.0,
+     "hi": 8.8
+    },
+    "fisher": 0.0011243671224070784,
+    "OR": [
+     5.27,
+     2.02,
+     13.06
+    ],
+    "p": 0.0011033616227173635,
+    "holm": 0.005516808113586818
+   }
+  ],
+  "either": [
+   {
+    "k": "monitoring",
+    "internal": {
+     "k": 4,
+     "n": 50,
+     "pct": 8.0,
+     "lo": 3.2,
+     "hi": 18.8
+    },
+    "external": {
+     "k": 9,
+     "n": 371,
+     "pct": 2.4,
+     "lo": 1.3,
+     "hi": 4.5
+    },
+    "fisher": 0.05601977974163504,
+    "OR": [
+     3.35,
+     0.92,
+     10.69
+    ],
+    "p": 0.06459663752537569,
+    "holm": 0.12919327505075137
+   },
+   {
+    "k": "response",
+    "internal": {
+     "k": 30,
+     "n": 50,
+     "pct": 60.0,
+     "lo": 46.2,
+     "hi": 72.4
+    },
+    "external": {
+     "k": 137,
+     "n": 371,
+     "pct": 36.9,
+     "lo": 32.2,
+     "hi": 41.9
+    },
+    "fisher": 0.003093230883511659,
+    "OR": [
+     2.44,
+     1.33,
+     4.57
+    ],
+    "p": 0.003943510829936226,
+    "holm": 0.015774043319744906
+   },
+   {
+    "k": "withdrawal",
+    "internal": {
+     "k": 5,
+     "n": 50,
+     "pct": 10.0,
+     "lo": 4.3,
+     "hi": 21.4
+    },
+    "external": {
+     "k": 43,
+     "n": 371,
+     "pct": 11.6,
+     "lo": 8.7,
+     "hi": 15.2
+    },
+    "fisher": 1.0,
+    "OR": [
+     0.98,
+     0.34,
+     2.37
+    ],
+    "p": 0.9646426921802294,
+    "holm": 0.9646426921802294
+   },
+   {
+    "k": "communication",
+    "internal": {
+     "k": 29,
+     "n": 50,
+     "pct": 58.0,
+     "lo": 44.2,
+     "hi": 70.6
+    },
+    "external": {
+     "k": 118,
+     "n": 371,
+     "pct": 31.8,
+     "lo": 27.3,
+     "hi": 36.7
+    },
+    "fisher": 0.0004337156280178402,
+    "OR": [
+     2.88,
+     1.58,
+     5.33
+    ],
+    "p": 0.0005731250245335878,
+    "holm": 0.002865625122667939
+   },
+   {
+    "k": "accountability",
+    "internal": {
+     "k": 9,
+     "n": 50,
+     "pct": 18.0,
+     "lo": 9.8,
+     "hi": 30.8
+    },
+    "external": {
+     "k": 22,
+     "n": 371,
+     "pct": 5.9,
+     "lo": 3.9,
+     "hi": 8.8
+    },
+    "fisher": 0.0059577583521580844,
+    "OR": [
+     3.68,
+     1.52,
+     8.46
+    ],
+    "p": 0.004850217787129152,
+    "holm": 0.015774043319744906
+   }
+  ],
+  "unverified": {
+   "gpt": 1,
+   "claude": 3
+  }
+ },
+ "gdpr_eu_link": {
+  "n": 20,
+  "art22": {
+   "both": 2,
+   "in_scope": 7
+  },
+  "art33": {
+   "both": 1,
+   "in_scope": 2
+  },
+  "art35": {
+   "both": 0,
+   "in_scope": 19
+  }
+ },
+ "flow": {
+  "snapshot": 1392,
+  "snapshot_latest_incident": "2026-02-27",
+  "excluded_pre_or_other_timing": 31,
+  "post_or_unlabelled": 1361,
+  "excluded_pre2020": 238,
+  "window": 1123,
+  "excluded_malicious": 403,
+  "excluded_misinformation": 152,
+  "domain_screened": 568,
+  "domain_unlabelled_reviewed": 150,
+  "excluded_manual": 88,
+  "excluded_manual_all_unlabelled": true,
+  "final": 480,
+  "by_year": {
+   "2020": 65,
+   "2021": 65,
+   "2022": 72,
+   "2023": 68,
+   "2024": 84,
+   "2025": 109,
+   "2026": 17
+  }
+ },
+ "missing": {
+  "sector": 411,
+  "country": 434
+ }
+}

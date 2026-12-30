@@ -1,0 +1,24 @@
+{
+ "snapshot": 1392,
+ "snapshot_latest_incident": "2026-02-27",
+ "excluded_pre_or_other_timing": 31,
+ "post_or_unlabelled": 1361,
+ "excluded_pre2020": 238,
+ "window": 1123,
+ "excluded_malicious": 403,
+ "excluded_misinformation": 152,
+ "domain_screened": 568,
+ "domain_unlabelled_reviewed": 150,
+ "excluded_manual": 88,
+ "excluded_manual_all_unlabelled": true,
+ "final": 480,
+ "by_year": {
+  "2020": 65,
+  "2021": 65,
+  "2022": 72,
+  "2023": 68,
+  "2024": 84,
+  "2025": 109,
+  "2026": 17
+ }
+}

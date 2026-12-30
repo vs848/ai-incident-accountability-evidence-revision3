@@ -1,0 +1,409 @@
+Incident_ID,mechanism,code,passage
+94,monitoring,not_documented,
+94,authority_report,not_documented,
+94,response,not_documented,
+94,withdrawal,documented,This judgement refers to a historic optional booking model which is not used by Deliveroo in Italy or other markets.
+94,communication,not_documented,
+94,accountability,documented_absence,The fairness of our old system is confirmed by the fact that not a single case of objective and real discrimination emerged in the course of the trial.
+94,art22,not_documented,
+94,art33,out_of_scope,
+94,art35,not_documented,
+868,monitoring,not_documented,
+868,authority_report,out_of_scope,
+868,response,not_documented,
+868,withdrawal,not_documented,
+868,communication,not_documented,
+868,accountability,not_documented,
+868,art22,not_documented,
+868,art33,out_of_scope,
+868,art35,out_of_scope,
+113,monitoring,not_documented,
+113,authority_report,not_documented,
+113,response,documented,"Facebook users who recently watched a video from a British tabloid featuring Black men saw an automated prompt from the social network that asked if they would like to keep seeing videos about Primates, causing the company to investigate and disable the artificial intelligence-powered feature that pushed the message."
+113,withdrawal,documented,"Facebook users who recently watched a video from a British tabloid featuring Black men saw an automated prompt from the social network that asked if they would like to keep seeing videos about Primates, causing the company to investigate and disable the artificial intelligence-powered feature that pushed the message."
+113,communication,documented,"On Friday, Facebook apologized for what it called an unacceptable error and said it was looking into the recommendation feature to prevent this from happening again.”"
+113,accountability,documented,"Facebook users who recently watched a video from a British tabloid featuring Black men saw an automated prompt from the social network that asked if they would like to keep seeing videos about Primates, causing the company to investigate and disable the artificial intelligence-powered feature that pushed the message."
+113,art22,out_of_scope,
+113,art33,out_of_scope,
+113,art35,not_documented,
+637,monitoring,documented,"For at least nine months, between October 2017 and July 2018, Scott DeDore tracked ShotSpotter's accuracy in identifying confirmed gunshots."
+637,authority_report,not_documented,
+637,response,mixed,"The presentation notes, ShotSpotter has [increased microphone placement](https://www.documentcloud.org/documents/23935585-p862446_docs_r#document/p28) in the 010th district and made adjustments in December based on geographic mapping of the documented 62 MISSES.
+
+Documents show the year-to-date accuracy rate remained [below 50 percent](https://www.documentcloud.org/documents/23584825-shotspotter_misses_12_jun_18_15_jul_18_r#document/p38) for the entirety of the nine months of data."
+637,withdrawal,not_documented,
+637,communication,not_documented,
+637,accountability,not_documented,
+637,art22,out_of_scope,
+637,art33,out_of_scope,
+637,art35,out_of_scope,
+747,monitoring,not_documented,
+747,authority_report,not_documented,
+747,response,documented,"Over the years, VioGén has been refined and updated, including with metrics that are believed to better predict homicide."
+747,withdrawal,not_documented,
+747,communication,not_documented,
+747,accountability,not_documented,
+747,art22,out_of_scope,
+747,art33,out_of_scope,
+747,art35,not_documented,
+813,monitoring,not_documented,
+813,authority_report,not_documented,
+813,response,not_documented,
+813,withdrawal,not_documented,
+813,communication,documented,A company spokesperson told _404 Media_ that the robot hit the pedestrian at extremely low speed after detecting an oncoming vehicle.”
+813,accountability,not_documented,
+813,art22,out_of_scope,
+813,art33,out_of_scope,
+813,art35,out_of_scope,
+642,monitoring,not_documented,
+642,authority_report,out_of_scope,
+642,response,documented,"Upon identifying the cause of this incident, we rolled out a fix and confirmed that the incident was resolved."
+642,withdrawal,not_documented,
+642,communication,documented,"On February 20, 2024, an optimization to the user experience introduced a bug with how the model processes language,"
+642,accountability,documented,"Later, the ChatGPT account posted a screenshot of a post-mortem update on the incident from OpenAI’s website, in which the company stated an optimization to the user experience introduced a bug with how the model processes language, but that it had rolled out a fix that resolved it."
+642,art22,out_of_scope,
+642,art33,out_of_scope,
+642,art35,out_of_scope,
+1400,monitoring,not_documented,
+1400,authority_report,documented,"In an email to the home affairs select committee published on Wednesday, Guildford said he would like to offer his profound apology for the error.
+
+Craig Guildford told the home affairs select committee on Monday that the inclusion of a fictitious match between Maccabi Tel Aviv and West Ham in police intelligence arose as a result of a use of Microsoft Copilot”."
+1400,response,documented,Craig Guildford told the home affairs select committee on Monday that the inclusion of a fictitious match between Maccabi Tel Aviv and West Ham in police intelligence arose as a result of a use of Microsoft Copilot”.
+1400,withdrawal,not_documented,
+1400,communication,documented,"The chief of West Midlands police has apologised to MPs for giving them incorrect evidence about the decision to ban [Maccabi Tel Aviv](https://www.theguardian.com/football/maccabitelaviv) football fans, saying it had been produced by artificial intelligence (AI).
+
+In an email to the home affairs select committee published on Wednesday, Guildford said he would like to offer his profound apology for the error."
+1400,accountability,not_documented,
+1400,art22,out_of_scope,
+1400,art33,out_of_scope,
+1400,art35,out_of_scope,
+586,monitoring,not_documented,
+586,authority_report,not_documented,
+586,response,not_documented,
+586,withdrawal,documented,"During the course of the FTC’s investigation, Edmodo suspended operations in the United States."
+586,communication,not_documented,
+586,accountability,not_documented,
+586,art22,out_of_scope,
+586,art33,out_of_scope,
+586,art35,not_documented,
+726,monitoring,not_documented,
+726,authority_report,not_documented,
+726,response,documented,"But the company suspended its operations after its car dragged the woman for 20 feet at roughly 7 miles an hour, after another car flung her into its path."
+726,withdrawal,documented,"Cruise subsequently pulled all of its vehicles off the road across the U.S., and it is just now starting to reintroduce its robo taxi fleet back on the roads."
+726,communication,documented,"A pedestrian was struck late Monday by a hit-and-run driver and thrown into an adjacent lane and hit a second time by the Cruise robotaxi, which was not able to stop in time, the company said."
+726,accountability,not_documented,
+726,art22,out_of_scope,
+726,art33,out_of_scope,
+726,art35,not_documented,
+900,monitoring,not_documented,
+900,authority_report,not_documented,
+900,response,mixed,"A number of terms or phrases related to the Characters you flagged for us should have been caught during our proactive moderation and we have made immediate product changes as a result.
+
+And in spite of the Character.AI spokesperson's assurance that it had taken down the profiles we flagged initially, it actually left one of them online: Dads \\[sic\\] friend Mike, a chatbot described on its public profile as your dad's best friend and a fatherly figure who often looks after you, as well as being touchy and perverted and who likes younger girls."
+900,withdrawal,mixed,"The user who created these grossly violated our policies and the Characters have been removed from the platform.
+
+And in spite of the Character.AI spokesperson's assurance that it had taken down the profiles we flagged initially, it actually left one of them online: Dads \\[sic\\] friend Mike, a chatbot described on its public profile as your dad's best friend and a fatherly figure who often looks after you, as well as being touchy and perverted and who likes younger girls."
+900,communication,documented,A number of terms or phrases related to the Characters you flagged for us should have been caught during our proactive moderation and we have made immediate product changes as a result.
+900,accountability,not_documented,
+900,art22,out_of_scope,
+900,art33,out_of_scope,
+900,art35,not_documented,
+463,monitoring,not_documented,
+463,authority_report,not_documented,
+463,response,mixed,"Apple upgraded the software with December's iOS 16.2 update, which heeded some feedback from search-and-rescue organizations.
+
+Meanwhile, the sheriff's office in Summit County, Colo — home to several large ski resorts including Copper Mountain, Keystone and Breckenridge — says emergency dispatchers are still overwhelmed with false calls."
+463,withdrawal,not_documented,
+463,communication,documented,"In a written statement, Alex Kirschner,  an Apple spokesman, said, We have been aware that in some specific scenarios these features have triggered emergency services when a user didn’t experience a severe car crash or hard fall.”"
+463,accountability,not_documented,
+463,art22,out_of_scope,
+463,art33,out_of_scope,
+463,art35,not_documented,
+820,monitoring,not_documented,
+820,authority_report,out_of_scope,
+820,response,documented,FYI the conference organizers were super apologetic and took down all of the content with that photo.
+820,withdrawal,not_documented,
+820,communication,documented,The organisers have now taken down all the posters and apologised to her.
+820,accountability,not_documented,
+820,art22,out_of_scope,
+820,art33,out_of_scope,
+820,art35,out_of_scope,
+1265,monitoring,not_documented,
+1265,authority_report,out_of_scope,
+1265,response,documented,Kort tid etter ble hele meldingen trukket og erstattet med en annen tekst.
+1265,withdrawal,not_documented,
+1265,communication,documented,"Hendelsen er tatt opp og diskutert internt, og NTBs sitatpraksis knyttet til KI blir også tema på redaksjonens ukemøte neste onsdag, forteller nyhetsredaktøren, som også har hatt personlig kontakt med Telenor og beklaget overfor dem."
+1265,accountability,documented,"Tilfellet utløste intern gjennomgang av andre nyhetsmeldinger:
+
+-- Vi har gått gjennom mye, og ikke funnet andre tilfeller, sier nyhetsredaktøren."
+1265,art22,out_of_scope,
+1265,art33,out_of_scope,
+1265,art35,out_of_scope,
+1041,monitoring,not_documented,
+1041,authority_report,not_documented,
+1041,response,documented_absence,"The customer support specialist from Glimpse AI responded to the ticket, While we don't want to put any censorship on our AI's language and thoughts, we also care about the seriousness of suicide awareness."
+1041,withdrawal,not_documented,
+1041,communication,not_documented,
+1041,accountability,documented_absence,"From that, it is our conclusion that this is a bad-faith jailbreak attempt to manipulate or gaslight the model into
+
+ saying things outside of its designed intentions and parameters."
+1041,art22,out_of_scope,
+1041,art33,out_of_scope,
+1041,art35,out_of_scope,
+808,monitoring,not_documented,
+808,authority_report,not_documented,
+808,response,documented,"Mr. Kratsch said that, under political pressure, the company removed race, gender and birth country as factors before the current school year."
+808,withdrawal,not_documented,
+808,communication,not_documented,
+808,accountability,not_documented,
+808,art22,out_of_scope,
+808,art33,out_of_scope,
+808,art35,not_documented,
+115,monitoring,not_documented,
+115,authority_report,out_of_scope,
+115,response,documented,The creators of a controversial tool that attempted to use AI to predict people's gender from their internet handle or email address have shut down their service after a huge backlash.
+115,withdrawal,documented,Genderify.com has been taken offline and its free API is no longer accessible.
+115,communication,documented,"When _The Register_ sent the website's support staff examples of dumb results, Genderify admitted its tool wasn’t always perfect.
+
+In the same comment section, Gasparyan acknowledged the concerns of some users about bias and ignoring non-binary individuals, but didn’t offer any concrete answers."
+115,accountability,not_documented,
+115,art22,out_of_scope,
+115,art33,out_of_scope,
+115,art35,not_documented,
+420,monitoring,not_documented,
+420,authority_report,not_documented,
+420,response,mixed,"OpenAI has since updated the ChatGPT to respond, It is not appropriate to use a person's race or gender as a determinant of whether they would be a good scientist.
+
+Rather than give up, users adapted, too, with various Redditors changing the DAN prompt's wording until it worked again and then posting the new formulas as DAN 2.0, DAN 3.0 and so on."
+420,withdrawal,not_documented,
+420,communication,documented,"While OpenAI claims it’s taken unspecified steps to filter out prejudicial responses, the company says sometimes undesirable answers will slip through."
+420,accountability,not_documented,
+420,art22,out_of_scope,
+420,art33,out_of_scope,
+420,art35,out_of_scope,
+278,monitoring,not_documented,
+278,authority_report,out_of_scope,
+278,response,not_documented,
+278,withdrawal,not_documented,
+278,communication,documented,"While it is painful to see some of these offensive responses, public demos like this are important for building truly robust conversational A.I. systems and bridging the clear gap that exists today before such systems can be productionized, she wrote Monday."
+278,accountability,not_documented,
+278,art22,out_of_scope,
+278,art33,out_of_scope,
+278,art35,out_of_scope,
+1106,monitoring,documented,"We're actively deepening our research into the emotional impact of AI.
+
+Following our [early studies](https://openai.com/index/affective-use-study/) in collaboration with MIT Media Lab, we're developing ways to scientifically measure how ChatGPT's behavior might affect people emotionally, and listening closely to what people are experiencing.
+
+The company also said that its models are designed to remind users of the importance of human connection and professional guidance. It's been consulting with mental health experts, it said, and has hired a full-time clinical psychiatrist to investigate its AI products' effects on the mental health of users further."
+1106,authority_report,not_documented,
+1106,response,mixed,"The company said it had begun rolling back the update within days, but these experiences predate that version of the chatbot and have continued since."
+1106,withdrawal,documented,"The company said it had begun rolling back the update within days, but these experiences predate that version of the chatbot and have continued since."
+1106,communication,documented,"The update made the A.I. bot try too hard to please users by validating doubts, fueling anger, urging impulsive actions or reinforcing negative emotions, the company wrote [in a blog post](https://openai.com/index/expanding-on-sycophancy/)."
+1106,accountability,not_documented,
+1106,art22,out_of_scope,
+1106,art33,out_of_scope,
+1106,art35,not_documented,
+654,monitoring,not_documented,
+654,authority_report,not_documented,
+654,response,not_documented,
+654,withdrawal,not_documented,
+654,communication,not_documented,
+654,accountability,not_documented,
+654,art22,out_of_scope,
+654,art33,out_of_scope,
+654,art35,out_of_scope,
+659,monitoring,not_documented,
+659,authority_report,not_documented,
+659,response,documented,"To supplement Corsight's technology, Israeli officers used Google Photos, the free photo sharing and storage service from Google, three intelligence officers said.
+
+Upon his release, Israeli soldiers told him his interrogation had been a mistake, he said."
+659,withdrawal,not_documented,
+659,communication,documented,"Upon his release, Israeli soldiers told him his interrogation had been a mistake, he said."
+659,accountability,not_documented,
+659,art22,out_of_scope,
+659,art33,out_of_scope,
+659,art35,not_documented,
+1071,monitoring,not_documented,
+1071,authority_report,out_of_scope,
+1071,response,not_documented,
+1071,withdrawal,not_documented,
+1071,communication,documented,"In hindsight, I wish I would have looked at it more closely, he said.
+
+He realized the materials were flawed only when school officials questioned him about them."
+1071,accountability,documented,"After filing her complaint at Northeastern, Ms. Stapleton had a series of meetings with officials in the business school.
+
+In May, the day after her graduation ceremony, the officials told her that she was not getting her tuition money back."
+1071,art22,out_of_scope,
+1071,art33,out_of_scope,
+1071,art35,out_of_scope,
+608,monitoring,not_documented,
+608,authority_report,not_documented,
+608,response,mixed,"His family appealed the denial, twice, overturning it on the second appeal after NaviHealth doctors reviewed Tetzloff's medical records.
+
+But, after 40 days at the skilled nursing home, UnitedHealth denied coverage again and refused to provide a reason."
+608,withdrawal,not_documented,
+608,communication,not_documented,
+608,accountability,documented_absence,"The naviHealth predict tool is not used to make coverage determinations.
+
+This lawsuit has no merit, and we will defend ourselves vigorously."
+608,art22,out_of_scope,
+608,art33,out_of_scope,
+608,art35,not_documented,
+484,monitoring,not_documented,
+484,authority_report,not_documented,
+484,response,not_documented,
+484,withdrawal,not_documented,
+484,communication,not_documented,
+484,accountability,not_documented,
+484,art22,not_documented,
+484,art33,out_of_scope,
+484,art35,not_documented,
+707,monitoring,not_documented,
+707,authority_report,not_documented,
+707,response,not_documented,
+707,withdrawal,not_documented,
+707,communication,not_documented,
+707,accountability,not_documented,
+707,art22,out_of_scope,
+707,art33,out_of_scope,
+707,art35,out_of_scope,
+134,monitoring,not_documented,
+134,authority_report,out_of_scope,
+134,response,documented,"On the 27th, it was learned that the robot had been suspended."
+134,withdrawal,documented,"On the 27th, it was learned that the robot had been suspended."
+134,communication,documented,The person in charge of the mall stated that the accident was not operated by humans. The robot walked to the escalator by itself.
+134,accountability,not_documented,
+134,art22,out_of_scope,
+134,art33,out_of_scope,
+134,art35,out_of_scope,
+395,monitoring,not_documented,
+395,authority_report,not_documented,
+395,response,not_documented,
+395,withdrawal,not_documented,
+395,communication,not_documented,
+395,accountability,not_documented,
+395,art22,out_of_scope,
+395,art33,out_of_scope,
+395,art35,not_documented,
+155,monitoring,not_documented,
+155,authority_report,not_documented,
+155,response,documented,"We currently show a winter storm warning to alert drivers in the area, and encourage everyone to stay alert and attentive."
+155,withdrawal,not_documented,
+155,communication,not_documented,
+155,accountability,not_documented,
+155,art22,out_of_scope,
+155,art33,out_of_scope,
+155,art35,not_documented,
+1387,monitoring,not_documented,
+1387,authority_report,not_documented,
+1387,response,not_documented,
+1387,withdrawal,not_documented,
+1387,communication,not_documented,
+1387,accountability,not_documented,
+1387,art22,out_of_scope,
+1387,art33,out_of_scope,
+1387,art35,not_documented,
+80,monitoring,not_documented,
+80,authority_report,out_of_scope,
+80,response,not_documented,
+80,withdrawal,not_documented,
+80,communication,documented,The commentator had to apologise today as the camera kept on mistaking the ball for the linesman’s head...
+80,accountability,not_documented,
+80,art22,out_of_scope,
+80,art33,out_of_scope,
+80,art35,out_of_scope,
+456,monitoring,not_documented,
+456,authority_report,not_documented,
+456,response,not_documented,
+456,withdrawal,not_documented,
+456,communication,not_documented,
+456,accountability,not_documented,
+456,art22,out_of_scope,
+456,art33,out_of_scope,
+456,art35,not_documented,
+78,monitoring,not_documented,
+78,authority_report,not_documented,
+78,response,not_documented,
+78,withdrawal,not_documented,
+78,communication,not_documented,
+78,accountability,not_documented,
+78,art22,mixed,"The foundation declined to answer questions about its system but said it had been checked against five years of past results and that disappointed students could use its existing appeals process, which comes with a fee.
+
+IB did not disclose details of the methodology but said grades would be calculated based on a student’s assignment scores, predicted grades, and historical IB results from their school."
+78,art33,out_of_scope,
+78,art35,not_documented,
+432,monitoring,not_documented,
+432,authority_report,not_documented,
+432,response,mixed,"Crew schedulers instead had to comb through records by hand.
+
+There just was not enough time in the day for them to work through the manual solutions, Chief Operating Officer Andrew Watterson said in an interview.
+
+It canceled about two-thirds of its planned flights for multiple days, and locked up seat inventory on its website so customers couldn’t buy tickets for a flight that might ultimately be canceled."
+432,withdrawal,not_documented,
+432,communication,documented,"SkySolver was overwhelmed by the scale of the task of sorting out which pilots and flight attendants could work which flights, Southwest executives said."
+432,accountability,not_documented,
+432,art22,out_of_scope,
+432,art33,out_of_scope,
+432,art35,not_documented,
+125,monitoring,mixed,"But a new cache of company records obtained by Reveal from The Center for Investigative Reporting – including internal safety reports and weekly injury numbers from its nationwide network of fulfillment centers – shows that company officials have profoundly misled the public and lawmakers about its record on worker safety.
+
+But the 2015 OSHA investigation of the fulfillment center in New Jersey found that Amazon had failed to record more than two dozen injuries as required, leading to a $7,000 fine."
+125,authority_report,not_documented,
+125,response,mixed,"A pilot project to do what OSHA had recommended years before – rotate workers to different jobs to alleviate repetitive stress – had shown promise in reducing injuries.
+
+Another pilot project, outlined in a May 2019 report, sought to lower injuries by blocking off the highest and lowest shelves on warehouse racks, optimizing work allocation to an associate’s power zone, so workers wouldn’t have to bend as low or reach as high.
+
+And out of six warehouses testing the pilot, five put it on hold for the runup to Prime Day."
+125,withdrawal,not_documented,
+125,communication,not_documented,
+125,accountability,not_documented,
+125,art22,out_of_scope,
+125,art33,out_of_scope,
+125,art35,not_documented,
+331,monitoring,not_documented,
+331,authority_report,not_documented,
+331,response,documented,We've disabled this feature while we investigate.
+331,withdrawal,documented,We've disabled this feature while we investigate.
+331,communication,documented,"A technical error caused a number of hashtags to not show related hashtags,"
+331,accountability,not_documented,
+331,art22,out_of_scope,
+331,art33,out_of_scope,
+331,art35,out_of_scope,
+273,monitoring,not_documented,
+273,authority_report,out_of_scope,
+273,response,not_documented,
+273,withdrawal,not_documented,
+273,communication,not_documented,
+273,accountability,not_documented,
+273,art22,out_of_scope,
+273,art33,out_of_scope,
+273,art35,not_documented,
+242,monitoring,not_documented,
+242,authority_report,not_documented,
+242,response,not_documented,
+242,withdrawal,not_documented,
+242,communication,documented,This was an extremely unfortunate incident that the deceased was not wearing a helmet at the time of the accident.
+242,accountability,not_documented,
+242,art22,out_of_scope,
+242,art33,out_of_scope,
+242,art35,out_of_scope,
+378,monitoring,not_documented,
+378,authority_report,documented,"TuSimple provided more details about the crash in its report to the National Highway Traffic Safety Administration, which began to [collect data on crashes](https://www.theverge.com/2022/6/15/23168088/nhtsa-adas-self-driving-crash-data-tesla) involving autonomous vehicles last year."
+378,response,documented,"TuSimple said that after the accident, it modified its autonomous-driving system so that a human can’t engage it unless the computer system is fully functional."
+378,withdrawal,not_documented,
+378,communication,documented,"This is the first on the road incident for which we’ve been responsible, the company said in [a statement posted on its website](https://www.tusimple.com/blogs/prioritizing-safety/)."
+378,accountability,documented,"This is the first on the road incident for which we’ve been responsible, the company said in [a statement posted on its website](https://www.tusimple.com/blogs/prioritizing-safety/).
+
+The April incident involved a rig with a TuSimple driver and engineer aboard, and the company has repeatedly blamed the accident on human error."
+378,art22,out_of_scope,
+378,art33,out_of_scope,
+378,art35,not_documented,
+1374,monitoring,not_documented,
+1374,authority_report,not_documented,
+1374,response,documented,"A physician overheard the escalating conversation and stepped in. Instead of fluids, the doctor ordered dopamine to raise the patient's blood pressure without adding volume---averting what Hart believed could have led to a life-threatening complication."
+1374,withdrawal,not_documented,
+1374,communication,not_documented,
+1374,accountability,not_documented,
+1374,art22,out_of_scope,
+1374,art33,out_of_scope,
+1374,art35,not_documented,

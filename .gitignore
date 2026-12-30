@@ -1,0 +1,6 @@
+snapshot/
+data/report_text.csv
+__pycache__/
+*.pyc
+.DS_Store
+.venv/
